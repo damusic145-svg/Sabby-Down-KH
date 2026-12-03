@@ -1,0 +1,6 @@
+{
+  "name": "សុវណ្ណវីដេអូ — ទាញយកវីដេអូ Facebook, TikTok និង YouTube",
+  "description": "កម្មវិធីគេហទំព័រទាញយកវីដេអូ និងសំឡេងគុណភាពខ្ពស់ពី Facebook, TikTok (គ្មានស្លាកសញ្ញា) និង YouTube ជាមួយរចនាបថ UX/UI បែបខ្មែរសម័យទំនើប។",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
